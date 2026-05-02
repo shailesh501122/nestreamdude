@@ -3,7 +3,8 @@
     "allow": [
       "Bash(git -C \"a:/Ai Projects/stream\" add .)",
       "Bash(git -C \"a:/Ai Projects/stream\" diff --cached --name-only)",
-      "Bash(grep -E \"\\(^|/\\)\\\\.env\\($|\\\\.local$\\)\")"
+      "Bash(grep -E \"\\(^|/\\)\\\\.env\\($|\\\\.local$\\)\")",
+      "Bash(git -C \"a:/Ai Projects/stream\" status)"
     ]
   }
 }
